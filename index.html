@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day | TammyGraphics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="floating-hearts" id="bg"></div>
+
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>Hi there, Valentine!</h1>
+        <p>
+            At <strong>TammyGraphics</strong>, we believe every great design starts with a little bit of love. 
+            Thank you for being the "highlight" of our work! 
+        </p>
+        <p><em>Wishing you a day filled with beautiful colors and even better memories.</em></p>
+        <div style="font-weight: bold; color: #ff4d6d;">— The TammyGraphics Team</div>
+    </div>
+
+    <script>
+        // Floating background script
+        const bg = document.getElementById('bg');
+        for (let i = 0; i < 15; i++) {
+            const bubble = document.createElement('div');
+            bubble.className = 'bubble';
+            const size = Math.random() * 60 + 20 + 'px';
+            bubble.style.width = size;
+            bubble.style.height = size;
+            bubble.style.left = Math.random() * 100 + 'vw';
+            bubble.style.animationDuration = Math.random() * 5 + 5 + 's';
+            bubble.style.animationDelay = Math.random() * 5 + 's';
+            bg.appendChild(bubble);
+        }
+    </script>
+</body>
+</html>
